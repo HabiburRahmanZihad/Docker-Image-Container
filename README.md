@@ -1,3 +1,13 @@
+<div align="center">
+  <p style="color: red; font-size: 1.4em; font-weight: bold; border: 2px solid red; padding: 12px; border-radius: 6px;">
+    🚫 RESTRICTED — DO NOT COPY 🚫<br/>
+    <span style="font-size: 0.85em; font-weight: normal;">
+      This document is for personal study purposes only.<br/>
+      Copying, reproducing, sharing, or distributing any content from this material is strictly prohibited.
+    </span>
+  </p>
+</div>
+
 # Docker Study Notes — Complete Reference
 
 > Detailed study notes on Docker: what it is, Dockerfiles, container management, image handling, lifecycle, restart policies, volumes, networks, environment variables, and registry operations.
