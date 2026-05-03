@@ -1,9 +1,11 @@
 <div align="center">
-  <p style="color: red; font-size: 1.4em; font-weight: bold; border: 2px solid red; padding: 12px; border-radius: 6px;">
+  <p style="color: red; font-size: 1.4em; font-weight: bold; border: 2px solid red; padding: 14px; border-radius: 6px;">
     🚫 RESTRICTED — DO NOT COPY 🚫<br/>
     <span style="font-size: 0.85em; font-weight: normal;">
       This document is for personal study purposes only.<br/>
-      Copying, reproducing, sharing, or distributing any content from this material is strictly prohibited.
+      Copying, reproducing, sharing, or distributing any content from this material is strictly prohibited.<br/><br/>
+      ⚖️ <strong>Any unauthorized use of this content will result in immediate legal action.</strong><br/>
+      <span style="font-size: 0.8em;">The author reserves all rights and will pursue copyright infringement claims to the fullest extent of the law.</span>
     </span>
   </p>
 </div>
@@ -1406,4 +1408,8 @@ Use `docker pull` when you want to **pre-download** an image without running it 
 
 ---
 
-*Study Notes — Docker Container & Image Management*
+<div align="center">
+  <p style="font-size: 1.1em; font-weight: bold;">Habibur Rahman Zihad</p>
+  <p style="color: gray; font-size: 0.95em;">Full-Stack Developer</p>
+  <p style="color: gray; font-size: 0.85em;">© 2026 All Rights Reserved</p>
+</div>
